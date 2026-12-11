@@ -32,6 +32,7 @@ fr: {
   all: "Tous", web: "Web", mobile: "Mobile", game: "Jeu", desktop: "Desktop",
   more: "Voir le détail →", role: "Rôle", stack: "Technologies", feat: "Points clés", site: "Voir le site en ligne →", code: "Voir le code sur GitHub →",
   contact_p: "Un projet, une collaboration ou une opportunité de stage ? Écris-moi, je réponds rapidement.",
+  foot_p: "Développeur Front End & Mobile. Je transforme des idées en applications utiles, du design au déploiement.", avail: "Disponible pour un stage", foot_contact: "Contact", totop: "Retour en haut",
   l_name: "Nom", l_email: "Email", l_msg: "Message", send: "Envoyer le message",
   err: "Merci de remplir tous les champs correctement.",
   ok: "Ton application s’ouvre pour envoyer le message.",
@@ -61,6 +62,7 @@ en: {
   all: "All", web: "Web", mobile: "Mobile", game: "Game", desktop: "Desktop",
   more: "View details →", role: "Role", stack: "Stack", feat: "Highlights", site: "View live site →", code: "View code on GitHub →",
   contact_p: "Got a project, a collaboration or an internship opportunity? Write to me, I reply quickly.",
+  foot_p: "Front-end & mobile developer. I turn ideas into useful applications, from design to deployment.", avail: "Open to an internship", foot_contact: "Contact", totop: "Back to top",
   l_name: "Name", l_email: "Email", l_msg: "Message", send: "Send message",
   err: "Please fill in all fields correctly.",
   ok: "Your app is opening to send the message.",
@@ -133,7 +135,9 @@ function render() {
   if (CONFIG.whatsapp) ln.push('<a href="https://wa.me/' + CONFIG.whatsapp + '" target="_blank" rel="noopener">WhatsApp</a>');
   if (CONFIG.linkedin) ln.push('<a href="' + CONFIG.linkedin + '" target="_blank" rel="noopener">LinkedIn</a>');
   if (CONFIG.github) ln.push('<a href="' + CONFIG.github + '" target="_blank" rel="noopener">GitHub</a>');
-  $("links").innerHTML = ln.map(function (l) { return "<li>" + l + "</li>"; }).join("");
+  var lis = ln.map(function (l) { return "<li>" + l + "</li>"; }).join("");
+  $("links").innerHTML = lis;
+  $("flinks").innerHTML = lis;
 }
 
 function openProject(i) {

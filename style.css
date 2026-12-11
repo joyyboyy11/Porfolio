@@ -64,7 +64,17 @@ input.err,textarea.err{border-color:#f87171}
 .links{list-style:none;padding:0;margin:0;display:grid;gap:10px}
 .links a{display:block;padding:12px 16px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--txt)}
 .links a:hover{border-color:var(--ac)}
-footer{margin-top:0;padding-top:26px;padding-bottom:36px;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
+footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px;padding-top:56px}
+.foot{display:grid;grid-template-columns:1.6fr 1fr;gap:40px;padding-bottom:36px}
+.foot p{margin:14px 0;max-width:420px;color:var(--soft)}
+.foot h3{margin:0 0 14px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ac);font-weight:600}
+.avail{display:inline-flex;align-items:center;gap:10px;font-size:13px;color:var(--txt);border:1px solid var(--line);border-radius:20px;padding:5px 14px;background:var(--card)}
+.avail i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
+.flist{list-style:none;padding:0;margin:0;display:grid;gap:10px}.flist a{color:var(--soft)}.flist a:hover{color:var(--ac)}
+.fbottom{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:20px;padding-bottom:28px;border-top:1px solid var(--line);font-size:13px}
+.totop{display:inline-flex;align-items:center;gap:8px;color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:7px 14px}
+.totop:hover{border-color:var(--ac);color:var(--ac)}
+@media(max-width:760px){.foot{grid-template-columns:1fr;gap:28px}footer{padding-top:40px}}
 dialog{width:min(640px,calc(100% - 32px));max-height:88vh;overflow:auto;background:var(--card);color:var(--txt);border:1px solid var(--line);border-radius:14px;padding:30px}
 dialog::backdrop{background:rgba(0,0,0,.65)}
 .x{position:absolute;top:10px;right:14px;background:none;border:0;color:var(--mut);font-size:28px;cursor:pointer}
