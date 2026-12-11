@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>CV · Cheikh Ahmeth NDAW</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="cv.css">
+</head>
+<body>
+<div class="tools"><button onclick="window.print()"><span class="fr">Télécharger en PDF</span><span class="en">Download as PDF</span></button></div>
+<main class="page">
+<header><h1>Cheikh Ahmeth NDAW</h1>
+<p class="role"><span class="fr">Développeur web, mobile & jeux vidéo</span><span class="en">Web, mobile & game developer</span></p>
+<p class="meta">Dakar · Thiès, Sénégal &nbsp;|&nbsp; github.com/cheikhahmeth11</p></header>
+
+<section><h2><span class="fr">Profil</span><span class="en">Profile</span></h2>
+<p class="fr">Étudiant en Licence 3 (Informatique de Gestion et développement d’applications), je conçois et développe seul des applications web, mobiles et desktop, de la conception au déploiement. Intérêts : jeux vidéo, e-commerce mode, code créatif.</p>
+<p class="en">Third-year student (Business Computing and Application Development) building web, mobile and desktop applications on my own, from design to deployment. Interests: games, fashion e-commerce, creative coding.</p></section>
+
+<section><h2><span class="fr">Formation</span><span class="en">Education</span></h2>
+<div class="row"><b><span class="fr">Licence 3 Informatique de Gestion</span><span class="en">Bachelor’s year 3, Business Computing</span></b><i>ENSUP AFRIQUE, Sénégal</i></div>
+<div class="row"><b><span class="fr">Licence 3 Informatique, développement d’applications</span><span class="en">Bachelor’s year 3, Computer Science, Application Development</span></b><i>Université Numérique Cheikh Hamidou Kane, Sénégal</i></div></section>
+
+<section><h2><span class="fr">Compétences</span><span class="en">Skills</span></h2>
+<ul class="cols">
+<li><b>Web :</b> HTML, CSS, JavaScript, Firebase, Firestore, Cloudinary</li>
+<li><b>Mobile :</b> Java (Android Studio), React Native, Room, SQLite</li>
+<li><b>Jeu / Games :</b> Unity 6, C#, pygame</li>
+<li><b>Desktop :</b> Python, Tkinter, SQLite</li>
+<li><b>Outils / Tools :</b> Figma, Git, GitHub, GLPI, Windows Server</li>
+</ul></section>
+
+<section><h2><span class="fr">Projets clés</span><span class="en">Key projects</span></h2>
+<div class="row"><b>Talent’Up SN</b><i>Firebase · Android</i><p class="fr">Plateforme de recrutement pour jeunes diplômés : CVthèque, présélection RH, abonnements.</p><p class="en">Recruitment platform for young graduates: CV database, HR pre-screening, subscriptions.</p></div>
+<div class="row"><b>Continua</b><i>React Native · SQLite</i><p class="fr">Suivi de traitement pour patients chroniques : rappels, profil santé d’urgence.</p><p class="en">Treatment tracking for chronic-disease patients: reminders, emergency health profile.</p></div>
+<div class="row"><b>Dakar Arena</b><i>Unity 6 · C#</i><p class="fr">Jeu de combat 2D avec IA à machine à états finis.</p><p class="en">2D fighting game with a finite-state-machine AI.</p></div>
+<div class="row"><b>Edusen</b><i>Java · Room</i><p class="fr">Application Android de gestion de formation avec espace admin.</p><p class="en">Android training-management app with an admin area.</p></div>
+<div class="row"><b>Baya by Nour · Sassoum Radiance · MobileShop Pro</b><i>HTML/CSS/JS · Firebase</i><p class="fr">Boutiques e-commerce avec panier, commande WhatsApp et administration.</p><p class="en">E-commerce shops with cart, WhatsApp checkout and administration.</p></div>
+</section>
+</main>
+<script>
+var l = new URLSearchParams(location.search).get("lang");
+try { if (!l) l = localStorage.getItem("lang"); } catch (e) {}
+document.documentElement.lang = l === "en" ? "en" : "fr";
+</script>
+</body>
+</html>
