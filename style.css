@@ -7,7 +7,7 @@ a{color:var(--ac);text-decoration:none}
 .wrap{max-width:1040px;margin:auto;padding:0 24px}
 header{position:sticky;top:0;z-index:5;background:var(--hdr);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:20px;height:64px}
-.logo{font-weight:700;font-size:20px;color:var(--txt);letter-spacing:.04em}.logo span{color:var(--ac)}
+.logo{display:flex;align-items:center;color:var(--txt)}.logo svg{display:block}
 nav{margin-left:auto;display:flex;gap:22px}
 nav a{color:var(--mut);font-size:14px;padding:4px 0;border-bottom:2px solid transparent}nav a:hover{color:var(--txt)}nav a.on{color:var(--ac);border-bottom-color:var(--ac)}
 #lang,#theme{background:none;border:1px solid var(--line);color:var(--mut);border-radius:6px;padding:5px 10px;cursor:pointer;font:600 12px inherit}
