@@ -10,7 +10,7 @@ var CONFIG = {
 var L = {
 fr: {
   kicker: "Développeur Front End & Mobile",
-  lead: "Étudiant en double Licence 3 (Informatique de Gestion et Développement d’Applications), je conçois des interfaces web et mobiles responsives et des projets complets connectés à des bases de données. Je recherche un stage de développeur front end.",
+  lead: "Étudiant en double Licence 3 (Informatique de Gestion et Développement d’Applications), je conçois des interfaces web et mobiles responsives et des projets complets connectés à des bases de données. Je recherche un stage ou un emploi de développeur front end.",
   cta1: "Voir mes projets", cta2: "Me contacter", cv: "Télécharger mon CV",
   f1: "Dakar · Thiès, Sénégal", f2: "ENSUP AFRIQUE · UN-CHK", f3: "Disponible immédiatement",
   nav: ["À propos", "Parcours", "Compétences", "Projets", "Contact"],
@@ -32,7 +32,7 @@ fr: {
   all: "Tous", web: "Web", mobile: "Mobile", game: "Jeu", desktop: "Desktop",
   more: "Voir le détail →", role: "Rôle", stack: "Technologies", feat: "Points clés", site: "Voir le site en ligne →", code: "Voir le code sur GitHub →",
   contact_p: "Un projet, une collaboration ou une opportunité de stage ? Écris-moi, je réponds rapidement.",
-  foot_p: "Développeur Front End & Mobile. Je transforme des idées en applications utiles, du design au déploiement.", avail: "Disponible pour un stage", foot_contact: "Contact", totop: "Retour en haut",
+  foot_p: "Développeur Front End & Mobile. Je transforme des idées en applications utiles, du design au déploiement.", avail: "Disponible pour un stage ou un emploi", foot_contact: "Contact", totop: "Retour en haut",
   l_name: "Nom", l_email: "Email", l_msg: "Message", send: "Envoyer le message",
   err: "Merci de remplir tous les champs correctement.",
   ok: "Ton application s’ouvre pour envoyer le message.",
@@ -40,7 +40,7 @@ fr: {
 },
 en: {
   kicker: "Front-end & mobile developer",
-  lead: "Dual third-year student (Business Computing and Application Development) building responsive web and mobile interfaces and complete database-driven projects. I’m looking for a front-end developer internship.",
+  lead: "Dual third-year student (Business Computing and Application Development) building responsive web and mobile interfaces and complete database-driven projects. I’m looking for a front-end developer internship or job.",
   cta1: "See my projects", cta2: "Contact me", cv: "Download my CV",
   f1: "Dakar · Thiès, Senegal", f2: "ENSUP AFRIQUE · UN-CHK", f3: "Available immediately",
   nav: ["About", "Journey", "Skills", "Projects", "Contact"],
@@ -62,7 +62,7 @@ en: {
   all: "All", web: "Web", mobile: "Mobile", game: "Game", desktop: "Desktop",
   more: "View details →", role: "Role", stack: "Stack", feat: "Highlights", site: "View live site →", code: "View code on GitHub →",
   contact_p: "Got a project, a collaboration or an internship opportunity? Write to me, I reply quickly.",
-  foot_p: "Front-end & mobile developer. I turn ideas into useful applications, from design to deployment.", avail: "Open to an internship", foot_contact: "Contact", totop: "Back to top",
+  foot_p: "Front-end & mobile developer. I turn ideas into useful applications, from design to deployment.", avail: "Open to an internship or a job", foot_contact: "Contact", totop: "Back to top",
   l_name: "Name", l_email: "Email", l_msg: "Message", send: "Send message",
   err: "Please fill in all fields correctly.",
   ok: "Your app is opening to send the message.",
