@@ -127,6 +127,7 @@ function render() {
       return '<button class="card" data-i="' + o.i + '"><span class="tag">' + d[o.p.c] + '</span><h3>' + o.p.n + '</h3><p>' + o.p[lang].d + '</p><div>' + chips(o.p.t) + '</div><span class="more">' + d.more + '</span></button>';
     }).join("");
   document.querySelectorAll(".card").forEach(function (b) { b.onclick = function () { openProject(+b.dataset.i); }; });
+  mark();
   var ln = [];
   if (CONFIG.email) ln.push('<a href="mailto:' + CONFIG.email + '">' + CONFIG.email + '</a>');
   if (CONFIG.whatsapp) ln.push('<a href="https://wa.me/' + CONFIG.whatsapp + '" target="_blank" rel="noopener">WhatsApp</a>');
@@ -172,4 +173,29 @@ $("form").addEventListener("submit", function (e) {
   st.textContent = d.ok; f.reset();
 });
 
+function paintTheme() {
+  var light = document.documentElement.dataset.theme === "light";
+  var sun = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+  var moon = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
+  $("theme").innerHTML = light ? moon : sun;
+  $("theme").title = light ? "Mode sombre / Dark mode" : "Mode clair / Light mode";
+}
+$("theme").onclick = function () {
+  var t = document.documentElement.dataset.theme === "light" ? "dark" : "light";
+  document.documentElement.dataset.theme = t;
+  try { localStorage.setItem("theme", t); } catch (e) {}
+  paintTheme();
+};
+paintTheme();
+
+var cur = "home";
+function mark() {
+  document.querySelectorAll("#nav a").forEach(function (a) { a.classList.toggle("on", a.getAttribute("href") === "#" + cur); });
+}
+if ("IntersectionObserver" in window) {
+  var io = new IntersectionObserver(function (en) {
+    en.forEach(function (e) { if (e.isIntersecting) { cur = e.target.id; mark(); } });
+  }, { rootMargin: "-45% 0px -50% 0px" });
+  ["home", "about", "path", "skills", "projects", "contact"].forEach(function (id) { io.observe($(id)); });
+}
 render();
