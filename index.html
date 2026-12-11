@@ -5,9 +5,6 @@
 <title>Cheikh Ahmeth NDAW · Développeur Front End & Mobile</title>
 <meta name="description" content="Portfolio de Cheikh Ahmeth NDAW, développeur Front End et mobile, double Licence 3 (ENSUP AFRIQUE et Université Numérique Cheikh Hamidou Kane), Sénégal. Disponible pour un stage.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,9 +12,8 @@
 <a class="logo" href="#home">CAN<span>.</span></a>
 <nav id="nav"></nav>
 <a class="btn sm" id="cvBtn" href="CV_Cheikh_Ahmeth_Ndaw.pdf" download data-t="cv"></a>
-<button id="theme" type="button" aria-label="Thème clair / sombre" title="Thème clair / sombre">☾</button>
 <button id="lang" aria-label="Language">EN</button>
-</div><div class="kente" aria-hidden="true"></div></header>
+</div></header>
 
 <main>
 <section class="hero wrap" id="home">
@@ -28,7 +24,7 @@
 <div class="cta"><a class="btn fill" href="#projects" data-t="cta1"></a><a class="btn" href="#contact" data-t="cta2"></a></div>
 <ul class="facts"><li data-t="f1"></li><li data-t="f2"></li><li data-t="f3"></li></ul>
 </div>
-<div class="frame"><img class="portrait" src="photo.jpg" alt="Cheikh Ahmeth NDAW en tenue de diplômé ENSUP Afrique" width="800" height="1066" fetchpriority="high"></div>
+<img class="photo" src="photo.jpg" alt="Cheikh Ahmeth NDAW" width="320" height="400">
 </section>
 
 <section class="wrap" id="about"><h2 data-t="h_about"></h2>
@@ -55,17 +51,9 @@
 </div></section>
 </main>
 
-<div class="kente" aria-hidden="true"></div>
 <footer class="wrap">© 2026 Cheikh Ahmeth NDAW · Dakar / Thiès, Sénégal</footer>
 
 <dialog id="dlg"><button class="x" id="dx" aria-label="Close">×</button><div id="dbody"></div></dialog>
 <script src="app.js"></script>
-<script>
-(function(){var b=document.getElementById("theme"),r=document.documentElement;
-var cur="";function mark(){var n=document.querySelectorAll("nav a");for(var i=0;i<n.length;i++)n[i].classList.toggle("on",n[i].getAttribute("href")==="#"+cur)}
-if("IntersectionObserver"in window){var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){cur=x.target.id;mark()}})},{rootMargin:"-45% 0px -50% 0px"});document.querySelectorAll("main section[id]").forEach(function(s){io.observe(s)});new MutationObserver(mark).observe(document.getElementById("nav"),{childList:true})}
-function sync(){b.textContent=r.dataset.theme==="dark"?"☀":"☾"}
-b.addEventListener("click",function(){r.dataset.theme=r.dataset.theme==="dark"?"light":"dark";try{localStorage.setItem("theme",r.dataset.theme)}catch(e){}sync()});sync()})();
-</script>
 </body>
 </html>
